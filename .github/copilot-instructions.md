@@ -1,0 +1,4 @@
+- Each endpoint lives in its own folder: `api/<name>/index.js` serves `/<name>`. `server.js` finds it automatically.
+- Put the endpoint's tests beside it, in `api/<name>/<name>.test.js`. Follow `api/hello`.
+- Use no npm dependencies. Run `npm test` before finishing.
+- Change only the files the work item allows.
